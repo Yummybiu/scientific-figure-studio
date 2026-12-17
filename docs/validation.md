@@ -13,6 +13,12 @@ python -m unittest discover -s tests -v
 
 The tests use temporary directories. They exercise installation and ZIP contents, local references, changing one observation, geometry and caption checks, missing assets, damaged inputs, equal-width proofs and preservation of existing files. They do not launch desktop applications.
 
+## 作品集核验 · Gallery
+
+The [gallery](gallery.md) includes three 180 mm plates. Inkscape exported each SVG as a one-page PDF and a PNG at 152 dpi. The delivery checker found the intended native widths and no linked image dependencies. Measured PDF heights were 93 mm for the koi, 75.6 mm for the point patterns and 63 mm for patch grouping.
+
+The [plate tests](../tests/test_plates.py) regenerate the jacket and both Python figures, check all 1,563 point positions, and recover the highlighted group from the spatial rule. Another test reads the scanline runs in the exported koi masks and recomputes the intersection, differences, union and displayed IoU.
+
 ## 桌面工具实际验证
 
 以下结果来自 Windows 上的两组合成输入。各软件使用同一份源数据，图中标签保持可选。导出完成后按实际宽度读图，再分别核对文字和测量值。

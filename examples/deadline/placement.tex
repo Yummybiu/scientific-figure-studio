@@ -1,0 +1,24 @@
+\documentclass[10pt]{article}
+\usepackage{graphicx}
+\setlength{\textwidth}{88mm}
+\setlength{\textheight}{150mm}
+\setlength{\oddsidemargin}{4mm}
+\setlength{\topmargin}{-4mm}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\begin{document}
+\section*{Paired requests}
+Policy B meets more deadlines. Does every request finish earlier?
+Figure~\ref{fig:deadline} compares the same six requests under both policies.
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=\linewidth]{build/deadline/figure.pdf}
+  \caption{Finish times relative to the deadline for each synthetic request.
+    Values at or below zero indicate on-time completion.
+    A circle and a diamond at the same horizontal position indicate a tie.}
+  \label{fig:deadline}
+\end{figure}
+
+B finishes later on r1 and r5. For r1 the extra time changes the outcome.
+Both policies still meet the deadline for r5.
+\end{document}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研插画工作室"
+  short_description: "从论文项目直接制作精细的可编辑科研配图，按版面复核数据并交付首稿"
+  default_prompt: "请用 $scientific-figure-studio 把当前论文里指定的图做成可直接排版的论文配图。"

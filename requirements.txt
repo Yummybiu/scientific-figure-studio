@@ -1,0 +1,3 @@
+-r skills/scientific-figure-studio/requirements.txt
+# Render the example PDF into a preview.
+pypdfium2>=4.27,<6

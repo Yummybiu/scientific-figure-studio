@@ -1,0 +1,7 @@
+request,arrival,deadline,finish_A,finish_B
+r1,0,6,5,7
+r2,2,9,12,8
+r3,3,15,16,12
+r4,6,12,13,10
+r5,8,19,17,18
+r6,11,21,20,20

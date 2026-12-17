@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="88mm" height="69.1mm" viewBox="0 0 88 69.1">
+  <title>Illustrative scheduler deadline comparison</title>
+  <g id="header">
+    <rect x="0" y="0" width="88" height="69.1" fill="#FFFFFF" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="4.25" font-weight="bold" text-anchor="start" x="2" y="5.5" fill="#182D37">Deadline attainment</text>
+    <circle stroke-width="0.50" cx="3.8" cy="11.2" r="1.42" fill="white" stroke="#45555C" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.95" font-weight="bold" text-anchor="start" x="6.9" y="12.15" fill="#45555C">A   3/6 on time</text>
+    <polygon points="48.8,10.049999999999999 49.949999999999996,11.2 48.8,12.35 47.65,11.2" fill="#006F79" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.95" font-weight="bold" text-anchor="start" x="51.9" y="12.15" fill="#006F79">B   5/6 on time</text>
+  </g>
+  <g id="deadline-axis">
+    <rect x="50.5" y="23.2" width="34.599999999999994" height="35.099999999999994" fill="#FAF1E8" />
+    <line stroke-width="0.2" x1="19.0" x2="19.0" y1="23.2" y2="58.3" stroke="#DEE4E5" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.65" font-weight="normal" text-anchor="middle" x="19.0" y="62.099999999999994" fill="#182D37">−3</text>
+    <line stroke-width="0.2" x1="29.5" x2="29.5" y1="23.2" y2="58.3" stroke="#DEE4E5" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.65" font-weight="normal" text-anchor="middle" x="29.5" y="62.099999999999994" fill="#182D37">−2</text>
+    <line stroke-width="0.2" x1="40.0" x2="40.0" y1="23.2" y2="58.3" stroke="#DEE4E5" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.65" font-weight="normal" text-anchor="middle" x="40.0" y="62.099999999999994" fill="#182D37">−1</text>
+    <line stroke-width="0.42" x1="50.5" x2="50.5" y1="23.2" y2="58.3" stroke="#45555C" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.65" font-weight="normal" text-anchor="middle" x="50.5" y="62.099999999999994" fill="#182D37">0</text>
+    <line stroke-width="0.2" x1="61.0" x2="61.0" y1="23.2" y2="58.3" stroke="#DEE4E5" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.65" font-weight="normal" text-anchor="middle" x="61.0" y="62.099999999999994" fill="#182D37">+1</text>
+    <line stroke-width="0.2" x1="71.5" x2="71.5" y1="23.2" y2="58.3" stroke="#DEE4E5" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.65" font-weight="normal" text-anchor="middle" x="71.5" y="62.099999999999994" fill="#182D37">+2</text>
+    <line stroke-width="0.2" x1="82.0" x2="82.0" y1="23.2" y2="58.3" stroke="#DEE4E5" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.65" font-weight="normal" text-anchor="middle" x="82.0" y="62.099999999999994" fill="#182D37">+3</text>
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.55" font-weight="bold" text-anchor="start" x="2" y="21.1" fill="#182D37">Request</text>
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.65" font-weight="bold" text-anchor="middle" x="34.75" y="21.1" fill="#182D37">Early</text>
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.65" font-weight="bold" text-anchor="middle" x="66.25" y="21.1" fill="#182D37">Late</text>
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.85" font-weight="bold" text-anchor="middle" x="50.5" y="66.7" fill="#182D37">Finish time − deadline (ms)</text>
+  </g>
+  <g id="request-r1">
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.75" font-weight="normal" text-anchor="start" x="2" y="27.055" fill="#182D37">r1</text>
+    <line stroke-width="0.48" x1="40.0" x2="61.0" y1="26.125" y2="26.125" stroke="#94A2A5" />
+    <circle stroke-width="0.50" cx="40.0" cy="26.125" r="1.42" fill="white" stroke="#45555C" />
+    <polygon points="61.0,24.975 62.15,26.125 61.0,27.275 59.85,26.125" fill="#006F79" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.45" font-weight="normal" text-anchor="start" x="7.5" y="26.985" fill="#006F79">B later</text>
+  </g>
+  <g id="request-r2">
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.75" font-weight="normal" text-anchor="start" x="2" y="32.905" fill="#182D37">r2</text>
+    <line stroke-width="0.48" x1="82.0" x2="40.0" y1="31.974999999999998" y2="31.974999999999998" stroke="#94A2A5" />
+    <circle stroke-width="0.50" cx="82.0" cy="31.974999999999998" r="1.42" fill="white" stroke="#45555C" />
+    <polygon points="40.0,30.825 41.15,31.974999999999998 40.0,33.125 38.85,31.974999999999998" fill="#006F79" />
+  </g>
+  <g id="request-r3">
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.75" font-weight="normal" text-anchor="start" x="2" y="38.755" fill="#182D37">r3</text>
+    <line stroke-width="0.48" x1="61.0" x2="19.0" y1="37.825" y2="37.825" stroke="#94A2A5" />
+    <circle stroke-width="0.50" cx="61.0" cy="37.825" r="1.42" fill="white" stroke="#45555C" />
+    <polygon points="19.0,36.675000000000004 20.15,37.825 19.0,38.975 17.85,37.825" fill="#006F79" />
+  </g>
+  <g id="request-r4">
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.75" font-weight="normal" text-anchor="start" x="2" y="44.605" fill="#182D37">r4</text>
+    <line stroke-width="0.48" x1="61.0" x2="29.5" y1="43.675" y2="43.675" stroke="#94A2A5" />
+    <circle stroke-width="0.50" cx="61.0" cy="43.675" r="1.42" fill="white" stroke="#45555C" />
+    <polygon points="29.5,42.525 30.65,43.675 29.5,44.824999999999996 28.35,43.675" fill="#006F79" />
+  </g>
+  <g id="request-r5">
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.75" font-weight="normal" text-anchor="start" x="2" y="50.455" fill="#182D37">r5</text>
+    <line stroke-width="0.48" x1="29.5" x2="40.0" y1="49.525" y2="49.525" stroke="#94A2A5" />
+    <circle stroke-width="0.50" cx="29.5" cy="49.525" r="1.42" fill="white" stroke="#45555C" />
+    <polygon points="40.0,48.375 41.15,49.525 40.0,50.675 38.85,49.525" fill="#006F79" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.45" font-weight="normal" text-anchor="start" x="7.5" y="50.385" fill="#006F79">B later</text>
+  </g>
+  <g id="request-r6">
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.75" font-weight="normal" text-anchor="start" x="2" y="56.305" fill="#182D37">r6</text>
+    <circle stroke-width="0.50" cx="40.0" cy="53.825" r="1.42" fill="white" stroke="#45555C" />
+    <polygon points="40.0,55.675000000000004 41.15,56.825 40.0,57.975 38.85,56.825" fill="#006F79" />
+    <text font-family="Arial, DejaVu Sans, sans-serif" font-size="2.45" font-weight="normal" text-anchor="start" x="7.5" y="56.235" fill="#45555C">tie</text>
+  </g>
+</svg>
